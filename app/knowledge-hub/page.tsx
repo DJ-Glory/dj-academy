@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { SITE_URL } from '@/lib/config'
+import { SITE_URL, OPEN_GRAPH_BASE } from '@/lib/config'
 
 export const metadata: Metadata = {
   title: 'DJ Knowledge Hub — Learn DJ Terms & Concepts',
@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     'Free DJ knowledge hub: what is BPM, what is beatmatching, Rekordbox vs Serato, and more — explained simply by Affection The DJ Academy, Ahmedabad.',
   alternates: { canonical: `${SITE_URL}/knowledge-hub` },
   openGraph: {
+    ...OPEN_GRAPH_BASE,
     url: `${SITE_URL}/knowledge-hub`,
     title: 'DJ Knowledge Hub | Affection The DJ Academy',
     description: 'Free explainers on BPM, beatmatching, DJ software and more.',
@@ -78,7 +79,7 @@ export default function KnowledgeHubPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       {/* ── HERO ─────────────────────────────────────────── */}
-      <section className="border-b border-[#3A2E52] pt-16 pb-14 relative overflow-hidden">
+      <section className="border-b border-line pt-16 pb-14 relative overflow-hidden">
         {/* Background glow */}
         <div
           aria-hidden="true"
@@ -87,10 +88,10 @@ export default function KnowledgeHubPage() {
 
         <div className="site-container relative">
           {/* Breadcrumb */}
-          <p className="font-mono text-[0.75rem] text-[#ABA3C4] mb-6 tracking-wider">
+          <p className="font-mono text-[0.75rem] text-ink-dim mb-6 tracking-wider">
             <Link
               href="/"
-              className="text-[#ABA3C4] no-underline transition-colors duration-150 hover:text-[#FFB627]"
+              className="text-ink-dim no-underline transition-colors duration-150 hover:text-gold"
             >
               Home
             </Link>
@@ -102,12 +103,12 @@ export default function KnowledgeHubPage() {
           <span className="readout">Free DJ Education</span>
 
           {/* H1 */}
-          <h1 className="font-display text-[clamp(2.2rem,4.5vw,3.8rem)] font-black uppercase leading-[1.05] tracking-tight text-[#EDEAF5] my-5">
+          <h1 className="font-display text-[clamp(2.2rem,4.5vw,3.8rem)] font-black uppercase leading-[1.05] tracking-tight text-ink my-5">
             Knowledge Hub
           </h1>
 
           {/* Subtitle */}
-          <p className="font-body text-[1.1rem] text-[#ABA3C4] max-w-[560px] leading-relaxed">
+          <p className="font-body text-[1.1rem] text-ink-dim max-w-[560px] leading-relaxed">
             Plain-language explainers on the terms and tools every DJ runs into.
           </p>
         </div>
@@ -125,12 +126,12 @@ export default function KnowledgeHubPage() {
       </section>
 
       {/* ── FAQ ──────────────────────────────────────────── */}
-      <section id="faq" className="bg-[#241933] border-y border-[#3A2E52] py-18">
+      <section id="faq" className="bg-plum border-y border-line py-18">
         <div className="site-container">
           {/* Section header */}
           <div className="mb-11">
             <span className="readout">FAQ</span>
-            <h2 className="font-display text-[clamp(2rem,4.5vw,3.2rem)] font-black uppercase tracking-tight text-[#EDEAF5] mt-4 leading-tight">
+            <h2 className="font-display text-[clamp(2rem,4.5vw,3.2rem)] font-black uppercase tracking-tight text-ink mt-4 leading-tight">
               Quick Answers
             </h2>
           </div>
@@ -138,14 +139,14 @@ export default function KnowledgeHubPage() {
           {/* FAQ items */}
           <div className="max-w-[760px]">
             {FAQS.map(({ q, a }) => (
-              <details key={q} className="faq-item border-b border-[#3A2E52]">
-                <summary className="flex justify-between items-center gap-4 cursor-pointer py-5.5 font-display text-[0.82rem] font-bold uppercase tracking-wider text-[#EDEAF5] select-none">
+              <details key={q} className="faq-item border-b border-line">
+                <summary className="flex justify-between items-center gap-4 cursor-pointer py-5.5 font-display text-[0.82rem] font-bold uppercase tracking-wider text-ink select-none">
                   <span>{q}</span>
-                  <span aria-hidden="true" className="shrink-0 font-mono text-[1.4rem] text-[#FFB627] leading-none font-normal">
+                  <span aria-hidden="true" className="shrink-0 font-mono text-[1.4rem] text-gold leading-none font-normal">
                     +
                   </span>
                 </summary>
-                <p className="font-body text-[0.95rem] text-[#ABA3C4] leading-relaxed pb-5.5 max-w-[680px]">
+                <p className="font-body text-[0.95rem] text-ink-dim leading-relaxed pb-5.5 max-w-[680px]">
                   {a}
                 </p>
               </details>
@@ -169,20 +170,20 @@ function ArticleCard({ href, tag, title, description }: { href: string; tag: str
   return (
     <Link
       href={href}
-      className="block bg-[#2E2043] border border-[#3A2E52] rounded-xl p-6.5 no-underline transition-all duration-180 hover:border-[#FFB627] hover:-translate-y-1"
+      className="block bg-plum2 border border-line rounded-xl p-6.5 no-underline transition-all duration-180 hover:border-gold hover:-translate-y-1"
     >
       {/* Tag */}
-      <span className="block font-mono text-[0.68rem] font-bold uppercase tracking-widest text-[#33E6CC] mb-3">
+      <span className="block font-mono text-[0.68rem] font-bold uppercase tracking-widest text-cyan mb-3">
         {tag}
       </span>
 
       {/* Title */}
-      <h3 className="font-display text-[1.1rem] font-bold text-[#FFB627] mb-2.5 leading-snug tracking-tight">
+      <h3 className="font-display text-[1.1rem] font-bold text-gold mb-2.5 leading-snug tracking-tight">
         {title}
       </h3>
 
       {/* Description */}
-      <p className="font-body text-[0.88rem] text-[#ABA3C4] leading-relaxed">
+      <p className="font-body text-[0.88rem] text-ink-dim leading-relaxed">
         {description}
       </p>
     </Link>

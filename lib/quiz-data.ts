@@ -1,5 +1,21 @@
+export const QUIZ_CATEGORIES = [
+  'Beatmatching',
+  'BPM',
+  'Phrasing',
+  'EQ',
+  'Harmonic Mixing',
+  'Track Selection',
+  'Crowd Reading',
+] as const
+
+export type QuizCategory = (typeof QUIZ_CATEGORIES)[number]
+
+/**
+ * `correct` is the index of the right answer in `options` as written here.
+ * The skill test shuffles options at runtime, so order here doesn't matter.
+ */
 export interface QuizQuestion {
-  cat: string
+  cat: QuizCategory
   q: string
   options: string[]
   correct: number

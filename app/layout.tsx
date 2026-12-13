@@ -5,7 +5,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import WhatsAppFloat from '@/components/WhatsAppFloat'
 import SmoothScroll from '@/components/SmoothScroll'
-import { SITE_URL, SITE_NAME } from '@/lib/config'
+import { SITE_URL, SITE_NAME, OPEN_GRAPH_BASE, SHARE_IMAGE } from '@/lib/config'
 
 /* ── Google Fonts ────────────────────────────────────────── */
 const unbounded = Unbounded({
@@ -59,19 +59,16 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true },
   },
   openGraph: {
-    type: 'website',
-    locale: 'en_IN',
+    ...OPEN_GRAPH_BASE,
     url: SITE_URL,
-    siteName: SITE_NAME,
     title: `${SITE_NAME} | Ahmedabad`,
     description: 'Learn DJing. Practice on real decks. Prepare for the real event floor.',
-    images: [{ url: `${SITE_URL}/og-image.jpg`, width: 1200, height: 630, alt: SITE_NAME }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${SITE_NAME} | Ahmedabad`,
     description: 'Learn DJing. Practice on real decks. Prepare for the real event floor.',
-    images: [`${SITE_URL}/og-image.jpg`],
+    images: [SHARE_IMAGE.url],
   },
   alternates: { canonical: SITE_URL },
 }
@@ -107,23 +104,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body
-        style={{
-          fontFamily: '"Manrope", system-ui, sans-serif',
-          backgroundColor: '#14101F',
-          color: '#EDEAF5',
-          margin: 0,
-          padding: 0,
-          minHeight: '100vh',
-          display: 'flex',
-          flexDirection: 'column',
-          overflowX: 'hidden',
-        }}
-      >
+      <body className="flex flex-col">
         <a className="skip-link" href="#main">Skip to content</a>
         <SmoothScroll />
         <Navbar />
-        <main id="main" style={{ flex: 1 }}>{children}</main>
+        <main id="main" className="flex-1">{children}</main>
         <Footer />
         <WhatsAppFloat />
       </body>

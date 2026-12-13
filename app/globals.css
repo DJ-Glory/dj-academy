@@ -12,6 +12,7 @@
   --color-ink:      #EDEAF5;
   --color-ink-dim:  #ABA3C4;
   --color-line:     #3A2E52;
+  --color-on-gold:  #1A1206; /* text on gold buttons */
 
   /* ── Font families ── */
   --font-display: "Unbounded", system-ui, sans-serif;
@@ -47,9 +48,9 @@ main section[id] {
 }
 
 body {
-  background-color: #14101F;
-  color: #EDEAF5;
-  font-family: "Manrope", system-ui, sans-serif;
+  background-color: var(--color-void);
+  color: var(--color-ink);
+  font-family: var(--font-body);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
@@ -104,11 +105,11 @@ a { text-decoration: none; }
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: "Space Mono", ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.76rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #33E6CC;
+  color: var(--color-cyan);
   background: rgba(51,230,204,0.08);
   border: 1px solid rgba(51,230,204,0.35);
   border-radius: 4px;
@@ -121,15 +122,15 @@ a { text-decoration: none; }
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #33E6CC;
-  box-shadow: 0 0 6px #33E6CC;
+  background: var(--color-cyan);
+  box-shadow: 0 0 6px var(--color-cyan);
   flex-shrink: 0;
 }
 
 /* ─── Waveform bars ──────────────────────────────────────── */
 .waveform-bar {
   flex: 1;
-  background: linear-gradient(180deg, #FFB627, #FF3D82);
+  background: linear-gradient(180deg, var(--color-gold), var(--color-magenta));
   border-radius: 2px;
   animation: pulse 1.4s ease-in-out infinite;
   transform-origin: bottom;
@@ -142,10 +143,10 @@ a { text-decoration: none; }
 /* ─── Ticker ─────────────────────────────────────────────── */
 .ticker-track {
   display: inline-flex;
-  font-family: "Space Mono", ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.8rem;
   letter-spacing: 0.08em;
-  color: #ABA3C4;
+  color: var(--color-ink-dim);
   padding: 10px 0;
   animation: scroll-left 26s linear infinite;
   white-space: nowrap;
@@ -153,7 +154,7 @@ a { text-decoration: none; }
 
 /* ─── Progress bar fill ──────────────────────────────────── */
 .bar-fill {
-  background: linear-gradient(90deg, #FF3D82, #FFB627);
+  background: linear-gradient(90deg, var(--color-magenta), var(--color-gold));
   height: 100%;
   transition: width 0.3s ease;
 }
@@ -167,8 +168,8 @@ details.faq-item summary { list-style: none; }
   position: absolute;
   left: -999px;
   top: 0;
-  background: #FFB627;
-  color: #1A1206;
+  background: var(--color-gold);
+  color: var(--color-on-gold);
   padding: 10px 16px;
   z-index: 100;
 }

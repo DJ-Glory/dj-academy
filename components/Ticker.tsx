@@ -10,10 +10,10 @@ export default function Ticker() {
   const all = [...items, ...items]
 
   return (
-    <div className="border-b border-[#3A2E52] bg-[#241933] overflow-hidden whitespace-nowrap">
+    <div className="border-b border-line bg-plum overflow-hidden whitespace-nowrap">
       <div className="ticker-track">
         {all.map((item, i) => (
-          <span key={i} className="px-6 border-r border-[#3A2E52]">
+          <span key={i} className="px-6 border-r border-line">
             {item}
           </span>
         ))}

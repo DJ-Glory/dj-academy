@@ -36,7 +36,7 @@ export default function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-40 w-full bg-[rgba(20,16,31,0.95)] backdrop-blur-md border-b border-[#3A2E52]">
+      <header className="sticky top-0 z-40 w-full bg-[rgba(20,16,31,0.95)] backdrop-blur-md border-b border-line">
         <div className="site-container flex items-center justify-between py-4 gap-4">
           {/* Left: Brand Logo */}
           <Link
@@ -44,10 +44,10 @@ export default function Navbar() {
             onClick={() => setDrawerOpen(false)}
             className="flex flex-col leading-[1.15] gap-0.5 no-underline shrink-0"
           >
-            <span className="font-display text-[0.95rem] font-bold uppercase tracking-wider text-[#EDEAF5]">
+            <span className="font-display text-[0.95rem] font-bold uppercase tracking-wider text-ink">
               AFFECTION
             </span>
-            <span className="font-display text-[0.95rem] font-bold uppercase tracking-wider text-[#FFB627]">
+            <span className="font-display text-[0.95rem] font-bold uppercase tracking-wider text-gold">
               THE DJ ACADEMY
             </span>
           </Link>
@@ -60,8 +60,8 @@ export default function Navbar() {
                 <Link
                   key={href}
                   href={href}
-                  className={`font-body text-[0.82rem] uppercase tracking-wider no-underline transition-colors duration-150 whitespace-nowrap hover:text-[#FFB627] ${
-                    active ? 'text-[#FFB627] font-semibold' : 'text-[#ABA3C4] font-medium'
+                  className={`font-body text-[0.82rem] uppercase tracking-wider no-underline transition-colors duration-150 whitespace-nowrap hover:text-gold ${
+                    active ? 'text-gold font-semibold' : 'text-ink-dim font-medium'
                   }`}
                 >
                   {label}
@@ -75,7 +75,7 @@ export default function Navbar() {
             {/* Desktop CTA */}
             <Link
               href="/courses#demo"
-              className="hidden lg:inline-flex font-body text-[0.8rem] font-bold uppercase tracking-wider bg-[#FFB627] text-[#1A1206] px-6 py-3 rounded-full no-underline transition-all duration-150 hover:shadow-[0_0_0_4px_rgba(255,182,39,0.25)] whitespace-nowrap"
+              className="hidden lg:inline-flex font-body text-[0.8rem] font-bold uppercase tracking-wider bg-gold text-on-gold px-6 py-3 rounded-full no-underline transition-all duration-150 hover:shadow-[0_0_0_4px_rgba(255,182,39,0.25)] whitespace-nowrap"
             >
               BOOK FREE DEMO
             </Link>
@@ -83,7 +83,7 @@ export default function Navbar() {
             {/* Mobile/Tablet CTA */}
             <Link
               href="/courses#demo"
-              className="inline-flex lg:hidden font-body text-[0.72rem] font-bold uppercase tracking-wider bg-[#FFB627] text-[#1A1206] px-4 py-2 rounded-full no-underline whitespace-nowrap"
+              className="inline-flex lg:hidden font-body text-[0.72rem] font-bold uppercase tracking-wider bg-gold text-on-gold px-4 py-2 rounded-full no-underline whitespace-nowrap"
             >
               FREE DEMO
             </Link>
@@ -94,9 +94,9 @@ export default function Navbar() {
               onClick={() => setDrawerOpen(true)}
               className="lg:hidden flex flex-col gap-1.5 p-1 bg-transparent border-0 cursor-pointer"
             >
-              <span className="block w-[22px] h-[2px] bg-[#EDEAF5] rounded-sm" />
-              <span className="block w-[22px] h-[2px] bg-[#EDEAF5] rounded-sm" />
-              <span className="block w-[22px] h-[2px] bg-[#EDEAF5] rounded-sm" />
+              <span className="block w-[22px] h-[2px] bg-ink rounded-sm" />
+              <span className="block w-[22px] h-[2px] bg-ink rounded-sm" />
+              <span className="block w-[22px] h-[2px] bg-ink rounded-sm" />
             </button>
           </div>
         </div>
@@ -114,22 +114,22 @@ export default function Navbar() {
       {/* Mobile/Tablet Left Sidebar Drawer Content */}
       <aside
         aria-label="Navigation Menu Drawer"
-        className={`fixed top-0 bottom-0 left-0 w-[290px] max-w-[85vw] bg-[#14101F] border-r border-[#3A2E52] z-[100] flex flex-col justify-between p-5 transition-transform duration-300 ease-in-out lg:hidden overflow-y-auto ${
+        className={`fixed top-0 bottom-0 left-0 w-[290px] max-w-[85vw] bg-void border-r border-line z-[100] flex flex-col justify-between p-5 transition-transform duration-300 ease-in-out lg:hidden overflow-y-auto ${
           drawerOpen ? 'translate-x-0 shadow-2xl' : '-translate-x-full'
         }`}
       >
         <div>
           {/* Drawer Top Header: Logo + Close Button */}
-          <div className="flex items-center justify-between mb-7 pb-4 border-b border-[#3A2E52]">
+          <div className="flex items-center justify-between mb-7 pb-4 border-b border-line">
             <Link
               href="/"
               onClick={() => setDrawerOpen(false)}
               className="flex flex-col leading-[1.15] gap-0.5 no-underline"
             >
-              <span className="font-display text-[0.9rem] font-bold uppercase text-[#EDEAF5]">
+              <span className="font-display text-[0.9rem] font-bold uppercase text-ink">
                 AFFECTION
               </span>
-              <span className="font-display text-[0.9rem] font-bold uppercase text-[#FFB627]">
+              <span className="font-display text-[0.9rem] font-bold uppercase text-gold">
                 THE DJ ACADEMY
               </span>
             </Link>
@@ -138,7 +138,7 @@ export default function Navbar() {
             <button
               aria-label="Close menu"
               onClick={() => setDrawerOpen(false)}
-              className="w-[34px] h-[34px] rounded-full bg-[#3A2E52]/40 border border-[#3A2E52] flex items-center justify-center text-[#EDEAF5] text-[1.1rem] cursor-pointer leading-none"
+              className="w-[34px] h-[34px] rounded-full bg-line/40 border border-line flex items-center justify-center text-ink text-[1.1rem] cursor-pointer leading-none"
             >
               ✕
             </button>
@@ -155,8 +155,8 @@ export default function Navbar() {
                   onClick={() => setDrawerOpen(false)}
                   className={`font-body text-[0.88rem] uppercase tracking-wider px-3.5 py-3 rounded-r-lg no-underline transition-all duration-150 ${
                     active
-                      ? 'text-[#FFB627] font-semibold bg-[#FFB627]/10 border-l-3 border-[#FFB627]'
-                      : 'text-[#ABA3C4] font-medium bg-transparent border-l-3 border-transparent hover:text-[#FFB627]'
+                      ? 'text-gold font-semibold bg-gold/10 border-l-3 border-gold'
+                      : 'text-ink-dim font-medium bg-transparent border-l-3 border-transparent hover:text-gold'
                   }`}
                 >
                   {label}
@@ -167,11 +167,11 @@ export default function Navbar() {
         </div>
 
         {/* Drawer Bottom CTA */}
-        <div className="pt-5 mt-6 border-t border-[#3A2E52]">
+        <div className="pt-5 mt-6 border-t border-line">
           <Link
             href="/courses#demo"
             onClick={() => setDrawerOpen(false)}
-            className="block w-full font-body text-[0.82rem] font-bold uppercase tracking-wider bg-[#FFB627] text-[#1A1206] px-5 py-3.5 rounded-full no-underline text-center shadow-[0_4px_14px_rgba(255,182,39,0.25)]"
+            className="block w-full font-body text-[0.82rem] font-bold uppercase tracking-wider bg-gold text-on-gold px-5 py-3.5 rounded-full no-underline text-center shadow-[0_4px_14px_rgba(255,182,39,0.25)]"
           >
             BOOK FREE DEMO
           </Link>
