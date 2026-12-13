@@ -10,7 +10,7 @@ export default function WhatsAppFloat() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Book a free DJ demo via WhatsApp"
-      className="fixed right-5 bottom-5 z-[60] w-14 h-14 rounded-full flex items-center justify-center bg-[#25d366] text-white shadow-[0_8px_30px_rgba(0,0,0,0.4)] border-[3px] border-void transition-transform duration-150 hover:scale-110"
+      className="wa-float fixed right-5 bottom-5 z-[60] w-14 h-14 rounded-full flex items-center justify-center bg-[#25d366] text-white shadow-[0_8px_30px_rgba(0,0,0,0.4)] border-[3px] border-void transition-[transform,opacity] duration-200 hover:scale-110"
     >
       <Image
         src="/whatsapp-white-icon.svg"

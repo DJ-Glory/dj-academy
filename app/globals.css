@@ -179,3 +179,13 @@ details.faq-item summary { list-style: none; }
 .jog-spin {
   animation: spin-slow 4s linear infinite;
 }
+
+/* ─── Floating WhatsApp button ───────────────────────────── */
+/* On phones the DJ booth fills the screen, so the button steps aside
+   while the booth is in view (class set by app/simulator/booth/engine.ts). */
+@media (max-width: 760px) {
+  html.booth-in-view .wa-float {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
