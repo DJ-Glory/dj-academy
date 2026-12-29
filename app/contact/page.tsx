@@ -6,7 +6,7 @@ import PageHero from "@/components/PageHero";
 import DemoForm from "./DemoForm";
 
 export const metadata: Metadata = {
-  title: "Contact & Free Demo – DJ Academy at TRP Mall, Bopal",
+  title: "Contact & Free DJ Demo in Bopal",
   description: "Visit Affection The DJ Academy at 4044, TRP Mall, BRTS Road, Bopal, Ahmedabad 380058. Call +91 84607 16151 or WhatsApp to book a free DJ demo session.",
   alternates: { canonical: "/contact" },
 };

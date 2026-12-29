@@ -10,7 +10,7 @@ import CtaBand from "@/components/CtaBand";
 import FaqList from "@/components/FaqList";
 
 export const metadata: Metadata = {
-  title: "Professional DJ Course in Ahmedabad – 3 Months, One-to-One",
+  title: "3-Month DJ Course in Ahmedabad",
   description: "Complete 3-month DJ course in Ahmedabad: 36 one-to-one sessions on Pioneer DJ CDJ-3000X & Denon DJ SC6000 Prime. Beatmatching, harmonic mixing, weddings, Garba, clubs. Denon DJ certificate.",
   alternates: { canonical: "/dj-course" },
 };

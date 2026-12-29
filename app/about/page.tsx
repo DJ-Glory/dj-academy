@@ -7,7 +7,7 @@ import PageHero from "@/components/PageHero";
 import CtaBand from "@/components/CtaBand";
 
 export const metadata: Metadata = {
-  title: "About – Founded by DJ Glory, Number 1 DJ Gujarat",
+  title: "About DJ Glory, Our Founder",
   description: "Affection The DJ Academy was founded by DJ Glory (Dipak Upadhyay): performing since 2012, official T-Series remixer, Denon DJ brand face for Gujarat & Rajasthan, Number 1 DJ Gujarat 2024–2026.",
   alternates: { canonical: "/about" },
 };

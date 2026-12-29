@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
     default: "DJ Course in Ahmedabad | Affection The DJ Academy by DJ Glory",
-    template: "%s | Affection The DJ Academy",
+    template: "%s | Affection DJ Academy",
   },
   description: SITE.description,
   applicationName: SITE.name,

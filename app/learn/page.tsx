@@ -5,7 +5,7 @@ import PageHero from "@/components/PageHero";
 import CtaBand from "@/components/CtaBand";
 
 export const metadata: Metadata = {
-  title: "DJ Knowledge Hub – Free Guides for Indian DJs",
+  title: "Free DJ Guides for Indian DJs",
   description: "Free DJ guides from Affection The DJ Academy: BPM and pitch maths, Camelot harmonic mixing, beatmatching by ear and the Indian wedding DJ guide.",
   alternates: { canonical: "/learn" },
 };

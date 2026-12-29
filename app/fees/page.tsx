@@ -7,7 +7,7 @@ import CtaBand from "@/components/CtaBand";
 import FaqList from "@/components/FaqList";
 
 export const metadata: Metadata = {
-  title: "DJ Course Fees in Ahmedabad – ₹45,000 All-Inclusive",
+  title: "DJ Course Fees in Ahmedabad: ₹45,000",
   description: "Affection The DJ Academy fee: ₹45,000 paid upfront or ₹50,000 in 3 instalments. Includes CDJ-3000X gear, free practice, Student Handbook and Denon DJ certificate. UPI, cards, net banking, cash.",
   alternates: { canonical: "/fees" },
 };

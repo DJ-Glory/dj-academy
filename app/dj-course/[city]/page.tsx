@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   if (!c) return {};
   const home = c.slug === "ahmedabad";
   return {
-    title: home ? "DJ Classes in Ahmedabad – Bopal, SG Highway & All Areas" : `DJ Course for ${c.name} Students – Train in Ahmedabad`,
+    title: home ? "DJ Classes in Bopal, Ahmedabad" : `DJ Course for ${c.name}${c.name.length > 12 ? "" : " Students"}`,
     description: home
       ? "One-to-one DJ classes in Ahmedabad at TRP Mall, Bopal. 3 months, 36 sessions on CDJ-3000X & SC6000 Prime. Easy to reach from SG Highway, Shela, Satellite, Thaltej and more."
       : `Learning DJing from ${c.name}? Join Affection The DJ Academy's 3-month, one-to-one DJ course in Ahmedabad (${c.distance.toLowerCase()} away), with flexible scheduling and a Denon DJ certificate.`,

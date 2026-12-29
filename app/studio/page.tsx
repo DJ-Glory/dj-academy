@@ -7,7 +7,7 @@ import PageHero from "@/components/PageHero";
 import CtaBand from "@/components/CtaBand";
 
 export const metadata: Metadata = {
-  title: "DJ Studio in Ahmedabad – Pioneer CDJ-3000X, DJM-A9 & Denon SC6000",
+  title: "DJ Studio in Ahmedabad: CDJ-3000X",
   description: "Train on Pioneer DJ CDJ-3000X, CDJ-3000, CDJ-2000NXS2, DJM-A9 and Denon DJ SC6000 Prime. Learn Rekordbox, Engine DJ, Serato, VirtualDJ, djay Pro, Traktor, FL Studio and Ableton.",
   alternates: { canonical: "/studio" },
 };

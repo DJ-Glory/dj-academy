@@ -7,7 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Free Online DJ Simulator – Practise Beatmatching in Your Browser",
+  title: "Free Online DJ Simulator",
   description: "Free browser DJ simulator by Affection The DJ Academy, Ahmedabad. Two decks, tempo, sync, nudge, 3-band EQ, channel faders and crossfader, with a live beat-alignment meter. No equipment needed.",
   alternates: { canonical: "/dj-simulator" },
 };

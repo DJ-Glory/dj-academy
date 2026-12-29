@@ -4,7 +4,7 @@ import PageHero from "@/components/PageHero";
 import CtaBand from "@/components/CtaBand";
 
 export const metadata: Metadata = {
-  title: "Free DJ Tools – BPM Pitch % Calculator & Camelot Key Matcher",
+  title: "Free BPM & Camelot Key Tools for DJs",
   description: "Free DJ tools: BPM to pitch % calculator, beat and bar timer, Camelot wheel key matcher and Key Lock semitone shift. By Affection The DJ Academy, Ahmedabad.",
   alternates: { canonical: "/dj-tools" },
 };

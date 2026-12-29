@@ -9,6 +9,7 @@ export type Block =
 export type Article = {
   slug: string;
   title: string;
+  seoTitle?: string; // only when title is over 60 characters
   description: string;
   kicker: string;
   minutes: number;
@@ -39,6 +40,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "camelot-wheel-harmonic-mixing",
     title: "Harmonic Mixing with the Camelot Wheel (Without Music Theory)",
+    seoTitle: "Harmonic Mixing with the Camelot Wheel: A Simple Guide",
     description: "Mix in key using Camelot codes: the three safe moves, the energy boost, the full key chart and the limits every Bollywood DJ should know.",
     kicker: "Harmonic mixing",
     minutes: 5,

@@ -5,7 +5,7 @@ import PageHero from "@/components/PageHero";
 import CtaBand from "@/components/CtaBand";
 
 export const metadata: Metadata = {
-  title: "Denon DJ Certified DJ Course in Ahmedabad",
+  title: "Denon DJ Certified Course, Ahmedabad",
   description: "Complete the Affection The DJ Academy course and receive a Denon DJ certificate. Learn what Denon DJ is and how to use your certificate for bookings, press kits and social media.",
   alternates: { canonical: "/certificate" },
 };

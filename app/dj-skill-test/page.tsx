@@ -3,7 +3,7 @@ import Quiz from "./Quiz";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: "Free DJ Skill Test – What's Your DJ Level?",
+  title: "Free DJ Skill Test: Find Your Level",
   description: "Ten real DJ scenarios on rhythm, EQ, beatmatching, harmonic mixing, crowd reading and weddings. Find your level for free with Affection The DJ Academy.",
   alternates: { canonical: "/dj-skill-test" },
 };

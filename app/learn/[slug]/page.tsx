@@ -12,7 +12,7 @@ type P = { params: Promise<{ slug: string }> };
 export function generateStaticParams() { return ARTICLES.map((a) => ({ slug: a.slug })); }
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const a = getArticle((await params).slug); if (!a) return {};
-  return { title: a.title, description: a.description, alternates: { canonical: `/learn/${a.slug}` }, openGraph: { type: "article", title: a.title, description: a.description } };
+  return { title: { absolute: a.seoTitle ?? a.title }, description: a.description, alternates: { canonical: `/learn/${a.slug}` }, openGraph: { type: "article", title: a.title, description: a.description } };
 }
 
 export default async function ArticlePage({ params }: P) {
